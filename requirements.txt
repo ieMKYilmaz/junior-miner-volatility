@@ -1,0 +1,12 @@
+# Tested in Google Colab (December 2026). Colab already includes most of these.
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+lightgbm
+arch
+shap
+tensorflow
+matplotlib
+yfinance

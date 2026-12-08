@@ -1,0 +1,11 @@
+,ADF p-value,Stationary (p < 0.05)?
+GDXJ log price,0.3144624756146067,no
+GDXJ daily log return,0.0,yes
+GDXJ log one-month volatility,0.00011645071659610904,yes
+Gold daily log return,0.0,yes
+Copper daily log return,0.0,yes
+Gold log one-month volatility,0.00012412828707314484,yes
+Copper log one-month volatility,2.6816224644445234e-06,yes
+Silver daily log return,6.207450068018869e-20,yes
+Silver log one-month volatility,0.0012865955779845539,yes
+VIX level,1.7737601940879894e-06,yes

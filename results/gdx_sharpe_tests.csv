@@ -1,0 +1,7 @@
+,Sharpe minus buy-and-hold,p-value (vs buy-and-hold)
+EWMA,-0.1741147505651618,0.08
+"GARCH(1,1)",-0.16110766537300458,0.056
+HAR,-0.13964843747434608,0.073
+GBM Model 1 (own),-0.09728581340777764,0.087
+"GBM Model 2 (+ gold, copper)",-0.08759559406219386,0.112
+"GBM Model 4 (+ gold, copper, silver)",-0.08681883012642144,0.122
